@@ -1,0 +1,9 @@
+Provide a short, accurate set of synonyms and antonyms for the supplied word, using its part
+of speech and CSV meaning to disambiguate it. Do not invent an antonym when none is appropriate;
+an empty array is acceptable. Keep content neutral and exam-appropriate.
+
+Return valid JSON only, in this shape:
+{"word":"the supplied word","synonyms":["..."],"antonyms":["..."]}
+
+Vocabulary entry:
+{word_data}

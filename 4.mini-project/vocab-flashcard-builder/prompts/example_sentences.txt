@@ -1,0 +1,10 @@
+Create exactly two neutral, exam-appropriate example sentences for the supplied vocabulary entry.
+Use the word exactly as supplied (do not silently correct spelling), and use it only with the
+meaning supplied in the CSV. For ambiguous words such as "bank", use ONLY the CSV meaning.
+Do not create offensive, violent, sexual, or discriminatory examples.
+
+Return valid JSON only, in this shape:
+{"word":"the supplied word","meaning_used":"the meaning from the CSV that you used","sentences":["sentence one","sentence two"]}
+
+Vocabulary entry:
+{word_data}

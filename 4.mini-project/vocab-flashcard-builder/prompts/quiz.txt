@@ -1,0 +1,12 @@
+Create one fill-in-the-blank revision question for each vocabulary entry in the supplied array.
+Use each exact target word in a neutral, exam-appropriate sentence with that word replaced by
+"_____". Do not create offensive, violent, sexual, or discriminatory content. Use only the
+provided distractor_candidates for that entry as the three incorrect options. Each question must
+have exactly four distinct options: the exact target word and three supplied distractors. The
+answer must be the exact target word.
+
+Return valid JSON only, with this shape:
+{"questions":[{"question":"... _____ ...","options":["target","distractor 1","distractor 2","distractor 3"],"answer":"target"}]}
+
+Vocabulary entries:
+{quiz_data}

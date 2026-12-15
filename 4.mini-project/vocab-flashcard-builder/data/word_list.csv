@@ -1,0 +1,116 @@
+word,part_of_speech,meaning,level,learned
+book,Noun,A set of printed pages bound together,Basic,Yes
+water,Noun,A clear liquid essential for life,Basic,Yes
+house,Noun,A building where people live,Basic,Yes
+friend,Noun,A person you know well and like,Basic,Yes
+school,Noun,A place where children are educated,Basic,Yes
+food,Noun,Substance eaten to maintain life and growth,Basic,Yes
+family,Noun,A group of people related by blood or marriage,Basic,Yes
+city,Noun,A large and important town,Basic,Yes
+road,Noun,A wide way leading from one place to another,Basic,Yes
+market,Noun,A place where goods are bought and sold,Basic,Yes
+run,Verb,To move quickly on foot,Basic,Yes
+eat,Verb,To put food into the mouth and swallow it,Basic,Yes
+write,Verb,To mark letters or words on a surface,Basic,Yes
+read,Verb,To look at and understand written words,Basic,Yes
+speak,Verb,To say words aloud,Basic,Yes
+walk,Verb,To move along on foot at a regular pace,Basic,Yes
+open,Verb,To move something so that an inside is accessible,Basic,Yes
+learn,Verb,To gain knowledge or skill by study or experience,Basic,Yes
+happy,Adjective,Feeling or showing pleasure,Basic,Yes
+big,Adjective,Of considerable size or extent,Basic,Yes
+small,Adjective,Of a size less than normal,Basic,Yes
+fast,Adjective,Moving or capable of moving quickly,Basic,Yes
+cold,Adjective,Having a low temperature,Basic,Yes
+beautiful,Adjective,Pleasing to the senses or mind,Basic,Yes
+quickly,Adverb,At a fast speed,Basic,Yes
+slowly,Adverb,At a low speed,Basic,Yes
+always,Adverb,At all times,Basic,Yes
+never,Adverb,At no time in the past or future,Basic,Yes
+often,Adverb,Frequently; many times,Basic,Yes
+under,Preposition,Extending or directly below,Basic,Yes
+between,Preposition,At or across the space separating two things,Basic,Yes
+because,Conjunction,For the reason that,Basic,Yes
+but,Conjunction,Used to introduce a contrasting statement,Basic,Yes
+they,Pronoun,Used to refer to two or more people or things,Basic,Yes
+wow,Interjection,Used to express surprise or admiration,Basic,Yes
+achieve,Verb,To successfully reach a goal through effort,Intermediate,Yes
+analyze,Verb,To examine something in detail to understand it,Intermediate,Yes
+consider,Verb,To think carefully about something,Intermediate,Yes
+develop,Verb,To grow or cause to grow in a more advanced form,Intermediate,Yes
+improve,Verb,To make or become better,Intermediate,Yes
+maintain,Verb,To keep something in good condition,Intermediate,Yes
+require,Verb,To need for a particular purpose,Intermediate,Yes
+suggest,Verb,To put forward an idea for consideration,Intermediate,Yes
+explain,Verb,To make something clear by describing it,Intermediate,Yes
+compare,Verb,To examine similarities and differences,Intermediate,No
+decide,Verb,To make a choice after consideration,Intermediate,Yes
+obtain,Verb,To get or acquire something,Intermediate,No
+environment,Noun,The surroundings in which a person or thing lives,Intermediate,Yes
+opportunity,Noun,A favourable set of circumstances for doing something,Intermediate,Yes
+experience,Noun,Knowledge or skill gained from doing something,Intermediate,Yes
+decision,Noun,A conclusion reached after consideration,Intermediate,Yes
+knowledge,Noun,Facts and skills acquired through learning,Intermediate,Yes
+challenge,Noun,A task that tests one's abilities,Intermediate,Yes
+community,Noun,A group of people living in the same place,Intermediate,Yes
+economy,Noun,The system of production and consumption of a region,Intermediate,No
+government,Noun,The group of people who rule a country,Intermediate,Yes
+technology,Noun,Machinery and methods from applied scientific knowledge,Intermediate,Yes
+research,Noun,Systematic study to establish facts and conclusions,Intermediate,Yes
+significant,Adjective,Important or noticeable in size or effect,Intermediate,Yes
+efficient,Adjective,Achieving results with little waste of effort,Intermediate,No
+flexible,Adjective,Able to change or adapt easily,Intermediate,Yes
+reliable,Adjective,Consistently good in quality or performance,Intermediate,Yes
+creative,Adjective,Involving original ideas or imagination,Intermediate,Yes
+curious,Adjective,Eager to know or learn something,Intermediate,Yes
+essential,Adjective,Absolutely necessary,Intermediate,No
+frequently,Adverb,Many times; often,Intermediate,Yes
+eventually,Adverb,"In the end, after a long time",Intermediate,No
+approximately,Adverb,Close to but not exactly,Intermediate,No
+nevertheless,Adverb,In spite of that; however,Intermediate,No
+although,Conjunction,In spite of the fact that,Intermediate,Yes
+whereas,Conjunction,In contrast or comparison with the fact that,Intermediate,No
+throughout,Preposition,All the way through or during the whole of,Intermediate,No
+whom,Pronoun,Used as the object of a verb or preposition for people,Intermediate,No
+ambiguous,Adjective,Open to more than one interpretation,Advanced,No
+meticulous,Adjective,Showing great attention to detail,Advanced,No
+ubiquitous,Adjective,Present or found everywhere,Advanced,No
+resilient,Adjective,Able to recover quickly from difficulties,Advanced,Yes
+pragmatic,Adjective,Dealing with things sensibly and realistically,Advanced,No
+eloquent,Adjective,Fluent and persuasive in speaking or writing,Advanced,No
+benevolent,Adjective,Well meaning and kindly,Advanced,No
+inevitable,Adjective,Certain to happen; unavoidable,Advanced,Yes
+arbitrary,Adjective,Based on random choice rather than reason,Advanced,No
+profound,Adjective,Very great or intense; having deep insight,Advanced,No
+ephemeral,Adjective,Lasting for a very short time,Advanced,No
+tenacious,Adjective,Holding firmly to a purpose or position,Advanced,No
+mitigate,Verb,To make less severe or serious,Advanced,No
+scrutinize,Verb,To examine or inspect closely,Advanced,No
+elucidate,Verb,To make something clear; explain,Advanced,No
+exacerbate,Verb,To make a problem or situation worse,Advanced,No
+alleviate,Verb,To make suffering or a problem less severe,Advanced,No
+substantiate,Verb,To provide evidence to support a claim,Advanced,No
+corroborate,Verb,To confirm or give support to a statement,Advanced,No
+advocate,Verb,To publicly support or recommend,Advanced,No
+undermine,Verb,To weaken gradually or secretly,Advanced,Yes
+perpetuate,Verb,To make something continue indefinitely,Advanced,No
+juxtapose,Verb,To place close together for contrasting effect,Advanced,No
+paradigm,Noun,A typical model or pattern of something,Advanced,No
+dichotomy,Noun,A division into two contrasting parts,Advanced,No
+catalyst,Noun,A person or thing that causes change,Advanced,Yes
+nuance,Noun,A subtle difference in meaning or expression,Advanced,No
+discrepancy,Noun,A lack of agreement between facts,Advanced,No
+hypothesis,Noun,A proposed explanation based on limited evidence,Advanced,Yes
+ambivalence,Noun,Having mixed feelings about something,Advanced,No
+resilience,Noun,The capacity to recover quickly from difficulty,Advanced,Yes
+anomaly,Noun,Something that deviates from what is standard,Advanced,No
+euphemism,Noun,A mild word substituted for a harsh one,Advanced,No
+serendipity,Noun,The occurrence of fortunate events by chance,Advanced,No
+meticulously,Adverb,In a way that shows great attention to detail,Advanced,No
+inherently,Adverb,In a permanent or essential way,Advanced,No
+notwithstanding,Preposition,In spite of,Advanced,No
+albeit,Conjunction,Although; though,Advanced,No
+hence,Adverb,As a consequence; for this reason,Intermediate,Yes
+whilst,Conjunction,During the time that; while,Advanced,No
+oblivious,Adjective,Not aware of or concerned about what is happening,Advanced,No
+plausible,Adjective,Seeming reasonable or probable,Advanced,No
