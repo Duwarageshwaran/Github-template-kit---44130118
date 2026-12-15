@@ -73,10 +73,11 @@ def validate_df(df: pd.DataFrame) -> tuple[bool, str]:
 
 
 def get_api_key() -> str | None:
-    """Load the configured Groq key without exposing it in the UI."""
+    """Load the Groq key from Streamlit secrets or .env without exposing it."""
+    api_key = None
     try:
         api_key = st.secrets["GROQ_API_KEY"]
-    except (StreamlitSecretNotFoundError, KeyError):
+    except Exception:  # no secrets file, or the key is not set
         api_key = None
 
     if not api_key:
@@ -85,8 +86,8 @@ def get_api_key() -> str | None:
 
     if not api_key:
         return None
-    api_key = api_key.strip()
-    if not api_key or api_key == "your_groq_api_key_here":
+    api_key = str(api_key).strip()
+    if not api_key or api_key == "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":
         return None
     return api_key
 
