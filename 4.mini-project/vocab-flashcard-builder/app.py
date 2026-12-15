@@ -23,7 +23,6 @@ from groq import (
     Groq,
     RateLimitError,
 )
-from streamlit.errors import StreamlitSecretNotFoundError
 
 MODEL_NAME = "llama-3.3-70b-versatile"
 REQUIRED_COLUMNS = ["word", "part_of_speech", "meaning", "level", "learned"]
