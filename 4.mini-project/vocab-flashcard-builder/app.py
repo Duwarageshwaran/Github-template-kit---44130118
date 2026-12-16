@@ -24,7 +24,7 @@ from groq import (
     RateLimitError,
 )
 
-MODEL_NAME = "llama-3.3-70b-versatile"
+MODEL_NAME = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 REQUIRED_COLUMNS = ["word", "part_of_speech", "meaning", "level", "learned"]
 LEVELS = ["Basic", "Intermediate", "Advanced"]
 LEARNED_VALUES = {"Yes", "No"}
@@ -104,7 +104,7 @@ def test_groq_connection(client: Groq) -> tuple[bool, str]:
         response = client.chat.completions.create(
             model=MODEL_NAME,
             messages=[{"role": "user", "content": "Reply with OK."}],
-            max_tokens=5,
+            max_tokens=100,
             timeout=15,
         )
     except AuthenticationError:
