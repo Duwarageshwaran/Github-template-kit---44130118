@@ -87,7 +87,7 @@ def get_api_key() -> str | None:
     if not api_key:
         return None
     api_key = str(api_key).strip()
-    if not api_key or api_key == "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":
+    if not api_key or api_key == "your_groq_api_key_here":
         return None
     return api_key
 
@@ -690,19 +690,20 @@ def main() -> None:
                 st.error(connection_message)
 
         df = st.session_state.get("vocab_df")
+        levels = st.multiselect("Filter by level", LEVELS, default=LEVELS)
         if df is None:
             st.caption("Upload a CSV or load the sample to begin.")
-            levels = st.multiselect("Filter by level", LEVELS, default=LEVELS)
-            st.slider("Number of words to study", 1, 1, 1, disabled=True)
             study_df = pd.DataFrame(columns=REQUIRED_COLUMNS)
         else:
-            levels = st.multiselect("Filter by level", LEVELS, default=LEVELS)
             filtered_unlearned = df.loc[
                 df["learned"].eq("No") & df["level"].isin(levels)
             ]
             if filtered_unlearned.empty:
                 st.caption("No unlearned words match these levels.")
-                st.slider("Number of words to study", 1, 1, 1, disabled=True)
+                study_df = filtered_unlearned
+            elif len(filtered_unlearned) == 1:
+                # st.slider needs min < max, so skip it for a single word.
+                st.caption("Number of words to study: 1")
                 study_df = filtered_unlearned
             else:
                 count = st.slider(
